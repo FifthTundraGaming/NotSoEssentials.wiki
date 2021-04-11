@@ -4,3 +4,4 @@ It essentially lets you create plugins without making a line of code and it gets
 
 
 ![The Visual Bucket logo](https://www.spigotmc.org/data/resource_icons/76/76474.jpg?1585096468)
+The _Visual Bucket_ logo
